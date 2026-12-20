@@ -1,17 +1,24 @@
 
 
+:root {
+  --font-karla: "Karla", sans-serif;
+  --radius-control: 0.3em;
+  --color-pale-green: hsl(148, 38%, 91%);
+  --color-gray: hsl(186, 15%, 59%);
+}
+
 *{
   box-sizing: border-box;
 }
 body{
   margin: 0;
   padding: 0;
-  background-color: hsl(148, 38%, 91%);
+  background-color: var(--color-pale-green);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  font-family: "Karla", sans-serif;
+  font-family: var(--font-karla);
 }
 .main{
   background-color: hsl(0, 0%, 100%);
@@ -24,7 +31,7 @@ body{
   max-width: 32em;
 }
 label{
-  color: hsl(186, 15%, 59%);
+  color: var(--color-gray);
   font-weight: bold;
 }
 .form-container{
@@ -34,7 +41,7 @@ label{
   flex-direction: column;
 }
 input{
-  border-radius:  0.3em;
+  border-radius:  var(--radius-control);
   border: 1px solid hsl(186, 15%, 59%);
 }
 input:hover{
@@ -78,11 +85,11 @@ h1{
 .radio-btn{
   border: 1px solid hsl(186, 15%, 59%);
   padding: 0.4em;
-  border-radius: 0.3em;
+  border-radius: var(--radius-control);
 }
 .radio-btn span{
-  font-family: "Karla", sans-serif;
-  color: hsl(186, 15%, 59%);
+  font-family: var(--font-karla);
+  color: var(--color-gray);
 }
 .form-group .radio-list{
   display: flex;
@@ -102,7 +109,7 @@ textarea{
   display: block;
   width: 100%;
   height: 100px;
-  border-radius: 0.3em;
+  border-radius: var(--radius-control);
   border: 1px solid hsl(186, 15%, 59%);
 }
 .consent-section{
@@ -122,9 +129,9 @@ button{
   padding: 0.8em 0.5em;
   border: none;
   background-color: hsl(169, 82%, 27%);
-  color: hsl(148, 38%, 91%);
+  color: var(--color-pale-green);
   border-radius: 0.5em;
-  font-family: "Karla", sans-serif;
+  font-family: var(--font-karla);
 }
 
 @media (max-width:375px) {
